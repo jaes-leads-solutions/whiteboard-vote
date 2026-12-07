@@ -1,0 +1,1 @@
+{"dependencies":{"@netlify/blobs":"^9.0.0"},"description":"The Whiteboard: a one-question, one-tap vote page for JAE's Newsletter. Static front end, Netlify Functions plus Netlify Blobs for the shared tally.","name":"whiteboard-vote","private":true,"scripts":{"test-local":"node test-server.js"},"type":"module","version":"1.0.0"}

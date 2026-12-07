@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# No build step: the site is plain HTML, CSS, and JavaScript.
+# Netlify installs the @netlify/blobs dependency from package.json
+# and deploys the functions in netlify/functions/.

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Whiteboard: Question of the Week</title>
+  <meta name="description" content="One question. One tap. See how you stack up. The Whiteboard is the weekly vote for Dream it. Build it. AI it.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <p class="kicker">Dream it. Build it. AI it.</p>
+    <h1>The <em>Whiteboard</em></h1>
+    <p class="subhead">One question. One tap. See how you stack up.</p>
+
+    <p id="demo-note" class="demo-note" hidden>Demo tally. Shared tally needs the live site.</p>
+
+    <section id="vote-section" aria-live="polite">
+      <p id="question" class="question">Loading the question...</p>
+      <ul id="options" class="options"></ul>
+    </section>
+
+    <section id="results-section" hidden aria-live="polite">
+      <h2>Results so far</h2>
+      <p id="verdict" class="verdict"></p>
+      <ul id="results" class="results"></ul>
+      <p id="total" class="total"></p>
+      <p class="return-link">Bookmark this page and come back any time. The tally keeps updating on <a href="./">this same page</a>.</p>
+    </section>
+
+    <section id="need-section" hidden>
+      <h2>Your turn, in one sentence</h2>
+      <p>What do you need AI to do for you first? Tell me in one sentence.</p>
+      <form id="need-form">
+        <label for="need-text" class="admin-field"><span class="sr-only">What do you need AI to do for you first?</span></label>
+        <textarea id="need-text" maxlength="280" placeholder="One sentence is plenty. No email needed."></textarea>
+        <p><button class="primary" type="submit">Send it</button></p>
+      </form>
+      <p id="need-status" class="need-status" role="status"></p>
+    </section>
+
+    <p id="teaser" class="teaser" hidden></p>
+
+    <section id="archive-section" hidden>
+      <h2>Past questions</h2>
+      <div id="archive"></div>
+    </section>
+
+    <footer>
+      <p>The Whiteboard is the weekly vote for <strong>Dream it. Build it. AI it.</strong>, Jay's newsletter for everyday people and local businesses. One question a week, no login, no email needed to vote.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

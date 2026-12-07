@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Whiteboard: Admin</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <p class="kicker">Dream it. Build it. AI it.</p>
+    <h1>The <em>Whiteboard</em> admin</h1>
+    <p class="subhead">Vote counts, one-sentence needs, and the live question.</p>
+
+    <div class="admin-field">
+      <label for="admin-key">Admin key</label>
+      <input type="password" id="admin-key" autocomplete="off" placeholder="Your ADMIN_KEY">
+      <p class="need-status">The key lives in Netlify, under Site settings, Environment variables, as ADMIN_KEY. It is never stored in this repo.</p>
+    </div>
+    <p><button class="primary" id="load-admin" type="button">Load admin</button></p>
+    <p id="admin-status" class="admin-status" role="status"></p>
+
+    <section id="admin-view" hidden>
+      <h2>Live question</h2>
+      <p id="live-question"></p>
+      <h2>Vote counts</h2>
+      <table>
+        <thead><tr><th>Option</th><th>Votes</th><th>Share</th></tr></thead>
+        <tbody id="counts-body"></tbody>
+      </table>
+      <p id="total" class="total"></p>
+
+      <h2>One-sentence needs</h2>
+      <ul id="needs-list" class="needs-list"></ul>
+      <p id="needs-empty" class="need-status">No sentences yet.</p>
+
+      <h2>Switch the live question</h2>
+      <div class="admin-field">
+        <label for="next-question">Next live question</label>
+        <select id="next-question"></select>
+      </div>
+      <p><button class="primary" id="switch-question" type="button">Make this the live question</button></p>
+      <p class="need-status">Switching archives the current question with its final tally, then starts the new one at zero.</p>
+
+      <h2>Past questions</h2>
+      <div id="archive"></div>
+      <p id="archive-empty" class="need-status">No past questions yet.</p>
+    </section>
+
+    <footer>
+      <p><a href="./">Back to the vote page</a></p>
+    </footer>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
